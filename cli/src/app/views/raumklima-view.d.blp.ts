@@ -6,4 +6,4 @@ declare const xml: string;
 export default xml;
 
 /** The class `template $BauplanerRaumklimaView` defines. */
-export declare const GTypeName: 'BauplanerRaumklimaView';
+export declare const GTypeName: "BauplanerRaumklimaView";

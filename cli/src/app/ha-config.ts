@@ -18,6 +18,7 @@
  * read/write path without writing into the user's own configuration.
  */
 
+import { DIR_NAME_NOW } from './build-profile.ts';
 import Gio from '@girs/gio-2.0';
 import GLib from '@girs/glib-2.0';
 
@@ -26,9 +27,9 @@ export interface HaConfig {
   token: string;
 }
 
-/** Where the credentials live: `$XDG_CONFIG_HOME/bauplaner/homeassistant.json`. */
+/** Where the credentials live: `$XDG_CONFIG_HOME/bauplaner/homeassistant.json` (`bauplaner-devel` for a development build). */
 export function haConfigPath(): string {
-  return GLib.build_filenamev([GLib.get_user_config_dir(), 'bauplaner', 'homeassistant.json']);
+  return GLib.build_filenamev([GLib.get_user_config_dir(), DIR_NAME_NOW, 'homeassistant.json']);
 }
 
 /**

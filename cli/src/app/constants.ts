@@ -1,3 +1,5 @@
+import { APP_ID_NOW, buildProfile, builtVersion } from './build-profile.ts';
+
 /**
  * Identity constants for the native GNOME (GTK4 + libadwaita) front-end.
  *
@@ -14,9 +16,9 @@
  * without a distinct id a launch just re-presents the running window). The
  * D-Bus devtools dest/path derive from this, so the override flows through.
  */
-export const APP_ID = globalThis.process?.env?.BP_APP_ID || 'eu.jumplink.Bauplaner';
-export const APP_NAME = 'Bauplaner';
-export const APP_VERSION = '0.1.0';
+export const APP_ID = globalThis.process?.env?.BP_APP_ID || APP_ID_NOW;
+export const APP_NAME = buildProfile === 'development' ? 'Bauplaner (Dev)' : 'Bauplaner';
+export const APP_VERSION = builtVersion ?? '0.1.0';
 
 /** GResource base path (derived from the app id) — used once resources are bundled. */
 export const RESOURCE_PATH = `/${APP_ID.replace(/\./g, '/')}`;

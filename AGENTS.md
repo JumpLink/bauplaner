@@ -41,6 +41,7 @@ The whole loop is `gjsify` end-to-end. From the repo root:
 gjsify install        # deps — NEVER `npm install` (it prunes the gjsify deps)
 gjsify run dev:app    # build + launch the native app
 gjsify run build      # CLI bundle
+gjsify run dev:app:dev  # development profile: id eu.jumplink.Bauplaner.Devel, config dir bauplaner-devel, "(Dev)" name; also build:app:dev, ship:dev
 gjsify run check      # type-check (cli + every package) + markup scan
 gjsify run test       # test suite under gjs
 ```
