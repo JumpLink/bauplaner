@@ -16,6 +16,9 @@
     "start": "cd cli && gjsify run start",
     "start:app": "cd cli && gjsify run start:app",
     "dev:app": "cd cli && gjsify run dev:app",
+    "dev:app:dev": "cd cli && gjsify run dev:app:dev",
+    "build:app:dev": "cd cli && gjsify run build:app:dev",
+    "ship:dev": "cd cli && gjsify run ship:dev",
     "test": "cd cli && gjsify run test"
   }
 }

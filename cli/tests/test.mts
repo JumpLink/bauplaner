@@ -47,9 +47,11 @@ import budget from './unit/budget.test.ts';
 import floorarea from './unit/floorarea.test.ts';
 import roofs from './unit/roofs.test.ts';
 import wohnflaeche from './unit/wohnflaeche.test.ts';
+import buildProfile from './unit/build-profile.test.ts';
 
 run({
   bauphysik,
+  buildProfile,
   lehmgraben,
   kosten,
   sh3d,
